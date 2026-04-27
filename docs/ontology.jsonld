@@ -1,0 +1,3576 @@
+[ {
+  "@id" : "_:genid1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass"
+  } ]
+}, {
+  "@id" : "_:genid10",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy"
+  } ]
+}, {
+  "@id" : "_:genid11",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasAssociatedRisk"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ]
+}, {
+  "@id" : "_:genid12",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Country"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isEstablishedIn"
+  } ],
+  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ]
+}, {
+  "@id" : "_:genid13",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass"
+  } ]
+}, {
+  "@id" : "_:genid14",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy"
+  } ]
+}, {
+  "@id" : "_:genid15",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasAssociatedRisk"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ]
+}, {
+  "@id" : "_:genid16",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#addressesIncident"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ]
+}, {
+  "@id" : "_:genid17",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#addressesIncident"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ]
+}, {
+  "@id" : "_:genid18",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass"
+  } ]
+}, {
+  "@id" : "_:genid19",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy"
+  } ]
+}, {
+  "@id" : "_:genid2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy"
+  } ]
+}, {
+  "@id" : "_:genid20",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasAssociatedRisk"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ]
+}, {
+  "@id" : "_:genid21",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass"
+  } ]
+}, {
+  "@id" : "_:genid22",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy"
+  } ]
+}, {
+  "@id" : "_:genid23",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#addressesIncident"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ]
+}, {
+  "@id" : "_:genid24",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass"
+  } ]
+}, {
+  "@id" : "_:genid25",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy"
+  } ]
+}, {
+  "@id" : "_:genid26",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass"
+  } ]
+}, {
+  "@id" : "_:genid27",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy"
+  } ]
+}, {
+  "@id" : "_:genid28",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#addressesIncident"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ]
+}, {
+  "@id" : "_:genid29",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasAssociatedRisk"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ]
+}, {
+  "@id" : "_:genid3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass"
+  } ]
+}, {
+  "@id" : "_:genid30",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Country"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isEstablishedIn"
+  } ],
+  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ]
+}, {
+  "@id" : "_:genid31",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassA"
+    }, {
+      "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassB"
+    }, {
+      "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassC"
+    }, {
+      "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassD"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid36",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassI"
+    }, {
+      "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIII"
+    }, {
+      "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIIa"
+    }, {
+      "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIIb"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy"
+  } ]
+}, {
+  "@id" : "_:genid41",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Country"
+    }, {
+      "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+    }, {
+      "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+    }, {
+      "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+    }, {
+      "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid47",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#Imp"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Infers that a medical device is an implantable active device when it is both active and implantable."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Active implantable device classification rule"
+  } ],
+  "http://www.w3.org/2003/11/swrl#body" : [ {
+    "@id" : "_:genid52"
+  } ],
+  "http://www.w3.org/2003/11/swrl#head" : [ {
+    "@id" : "_:genid54"
+  } ]
+}, {
+  "@id" : "_:genid48",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first" : [ {
+    "@id" : "_:genid49"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest" : [ {
+    "@list" : [ ]
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#AtomList"
+  } ]
+}, {
+  "@id" : "_:genid49",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isImplantable"
+  } ]
+}, {
+  "@id" : "_:genid5",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#addressesIncident"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ]
+}, {
+  "@id" : "_:genid50",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first" : [ {
+    "@id" : "_:genid51"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest" : [ {
+    "@id" : "_:genid48"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#AtomList"
+  } ]
+}, {
+  "@id" : "_:genid51",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isActive"
+  } ]
+}, {
+  "@id" : "_:genid52",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first" : [ {
+    "@id" : "_:genid53"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest" : [ {
+    "@id" : "_:genid50"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#AtomList"
+  } ]
+}, {
+  "@id" : "_:genid53",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#ClassAtom"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ]
+}, {
+  "@id" : "_:genid54",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first" : [ {
+    "@id" : "_:genid55"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest" : [ {
+    "@list" : [ ]
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#AtomList"
+  } ]
+}, {
+  "@id" : "_:genid55",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#ClassAtom"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ImplantableActiveDevice"
+  } ]
+}, {
+  "@id" : "_:genid56",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#Imp"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Infers that a medical device is an in vitro diagnostic device when the device is marked as IVD."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "IVD classification rule"
+  } ],
+  "http://www.w3.org/2003/11/swrl#body" : [ {
+    "@id" : "_:genid59"
+  } ],
+  "http://www.w3.org/2003/11/swrl#head" : [ {
+    "@id" : "_:genid61"
+  } ]
+}, {
+  "@id" : "_:genid57",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first" : [ {
+    "@id" : "_:genid58"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest" : [ {
+    "@list" : [ ]
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#AtomList"
+  } ]
+}, {
+  "@id" : "_:genid58",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isIVD"
+  } ]
+}, {
+  "@id" : "_:genid59",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first" : [ {
+    "@id" : "_:genid60"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest" : [ {
+    "@id" : "_:genid57"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#AtomList"
+  } ]
+}, {
+  "@id" : "_:genid6",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass"
+  } ]
+}, {
+  "@id" : "_:genid60",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#ClassAtom"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ]
+}, {
+  "@id" : "_:genid61",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first" : [ {
+    "@id" : "_:genid62"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest" : [ {
+    "@list" : [ ]
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#AtomList"
+  } ]
+}, {
+  "@id" : "_:genid62",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#ClassAtom"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#InVitroDiagnosticDevice"
+  } ]
+}, {
+  "@id" : "_:genid63",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#Imp"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Infers that a risk affects a device type from the device and incident associations recorded in the vigilance workflow."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Risk-to-device inference rule"
+  } ],
+  "http://www.w3.org/2003/11/swrl#body" : [ {
+    "@id" : "_:genid68"
+  } ],
+  "http://www.w3.org/2003/11/swrl#head" : [ {
+    "@id" : "_:genid70"
+  } ]
+}, {
+  "@id" : "_:genid64",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first" : [ {
+    "@id" : "_:genid65"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest" : [ {
+    "@list" : [ ]
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#AtomList"
+  } ]
+}, {
+  "@id" : "_:genid65",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#r"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasAssociatedRisk"
+  } ]
+}, {
+  "@id" : "_:genid66",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first" : [ {
+    "@id" : "_:genid67"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest" : [ {
+    "@id" : "_:genid64"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#AtomList"
+  } ]
+}, {
+  "@id" : "_:genid67",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#a"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#addressesIncident"
+  } ]
+}, {
+  "@id" : "_:genid68",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first" : [ {
+    "@id" : "_:genid69"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest" : [ {
+    "@id" : "_:genid66"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#AtomList"
+  } ]
+}, {
+  "@id" : "_:genid69",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#a"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#involvesDevice"
+  } ]
+}, {
+  "@id" : "_:genid7",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy"
+  } ]
+}, {
+  "@id" : "_:genid70",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first" : [ {
+    "@id" : "_:genid71"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest" : [ {
+    "@list" : [ ]
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#AtomList"
+  } ]
+}, {
+  "@id" : "_:genid71",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#r"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#affectsDeviceType"
+  } ]
+}, {
+  "@id" : "_:genid8",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#addressesIncident"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ]
+}, {
+  "@id" : "_:genid9",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass"
+  } ]
+}, {
+  "@id" : "http://dbpedia.org/ontology/Country",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
+    "@id" : "http://dbpedia.org/ontology/"
+  } ]
+}, {
+  "@id" : "http://dbpedia.org/resource/Medical_device",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2002/07/owl#sameAs" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DEV-001"
+  } ]
+}, {
+  "@id" : "http://dbpedia.org/resource/Medtronic",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2002/07/owl#sameAs" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-001"
+  } ]
+}, {
+  "@id" : "http://dbpedia.org/resource/Republic_of_Ireland",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2002/07/owl#sameAs" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Ireland"
+  } ]
+}, {
+  "@id" : "http://purl.org/dc/terms/created",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/creator",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/description",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/license",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/publisher",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/title",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/versionIRI",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
+  "http://purl.org/dc/terms/created" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2026-04-24"
+  } ],
+  "http://purl.org/dc/terms/creator" : [ {
+    "@language" : "en",
+    "@value" : "Francisco Rafael Ruiz González"
+  }, {
+    "@language" : "en",
+    "@value" : "Álvaro Trapero Franch"
+  } ],
+  "http://purl.org/dc/terms/description" : [ {
+    "@language" : "en",
+    "@value" : "An ontology for representing high-risk medical devices, in vitro diagnostic devices, manufacturers, risks, incidents and field safety corrective actions in the European EUDAMED regulatory context"
+  } ],
+  "http://purl.org/dc/terms/license" : [ {
+    "@language" : "en",
+    "@value" : "https://creativecommons.org/licenses/by/4.0/"
+  } ],
+  "http://purl.org/dc/terms/publisher" : [ {
+    "@language" : "en",
+    "@value" : "UOC"
+  } ],
+  "http://purl.org/dc/terms/title" : [ {
+    "@language" : "en",
+    "@value" : "EUDAMED Ontology for High-Risk Medical Devices and IVDs"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#vann:preferredNamespacePrefix" : [ {
+    "@language" : "en",
+    "@value" : "eudamed"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#vann:preferredNamespaceUri" : [ {
+    "@language" : "en",
+    "@value" : "https://www.uoc.edu/knowledgeManagement/eudamed-ontology#"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Ontology for representing high-risk medical devices, in vitro diagnostic devices, manufacturers, risks, incidents and field safety corrective actions in the European EUDAMED regulatory context."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "EUDAMED Ontology for High-Risk Medical Devices and IVDs"
+  } ],
+  "http://www.w3.org/2002/07/owl#versionIRI" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology/1.0"
+  }, {
+    "@language" : "en",
+    "@value" : "https://www.uoc.edu/knowledgeManagement/eudamed-ontology/1.0"
+  } ],
+  "http://www.w3.org/2002/07/owl#versionInfo" : [ {
+    "@language" : "en",
+    "@value" : "Version 1.0"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ActiveDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A medical device that depends on a source of energy other than that directly generated by the human body or gravity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Active Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  }, {
+    "@id" : "_:genid1"
+  }, {
+    "@id" : "_:genid2"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ActiveImplant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An active medical device intended to be totally or partially introduced into the human body and remain after the procedure"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Active Implant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  }, {
+    "@id" : "_:genid3"
+  }, {
+    "@id" : "_:genid4"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassA",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isSubclassifiedUnder" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassB"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassC"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassD"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The lowest IVDR risk class for in vitro diagnostic devices"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class A"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#IVDRRisk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassB",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isSubclassifiedUnder" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassC"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassD"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An IVDR risk class for low-to-moderate-risk in vitro diagnostic devices"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class B"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#IVDRRisk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassC",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isSubclassifiedUnder" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassD"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An IVDR risk class for high individual risk or moderate public health risk devices"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class C"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#IVDRRisk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassD",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The highest IVDR risk class for in vitro diagnostic devices"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class D"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#IVDRRisk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassI",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isSubclassifiedUnder" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIII"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIIa"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIIb"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The lowest MDR risk class for medical devices"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class I"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MDRRisk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIII",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The highest MDR risk class for medical devices"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class III"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MDRRisk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIIa",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isSubclassifiedUnder" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIII"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIIb"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An MDR risk class for medium-risk medical devices"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class IIa"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MDRRisk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIIb",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isSubclassifiedUnder" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIII"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An MDR risk class for medium-high-risk medical devices"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class IIb"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MDRRisk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#CompetentAuthority",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Name of the competent authority responsible for the manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "competent authority"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ContaminationRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk related to contamination of the device, specimen or clinical environment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Contamination Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ProductQuality"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Country",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A country associated with the location or registration of a manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://dbpedia.org/ontology/Country"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#CybersecurityRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk related to cybersecurity threats affecting the medical device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Cybersecurity Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DeviceSafety"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DEV-001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#deviceName" : [ {
+    "@value" : "HeartMate 3 LVAD"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIII"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#intentedPurpose" : [ {
+    "@value" : "Ventricular assist device for end-stage heart failure"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isActive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isIVD" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isReusable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-001"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#regulatoryFramework" : [ {
+    "@value" : "MDR"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#udiDI" : [ {
+    "@value" : "(01)00380740009095"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ImplantableActiveDevice"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  }, {
+    "@id" : "_:genid26"
+  }, {
+    "@id" : "_:genid27"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual medical device represented in the ontology and classified under the MDR framework"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "DEV-001"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DEV-002",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#deviceName" : [ {
+    "@value" : "Micra AV Transcatheter Pacing System"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIII"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#intentedPurpose" : [ {
+    "@value" : "Leadless cardiac pacemaker for atrioventricular synchrony"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isActive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isIVD" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isReusable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-001"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#regulatoryFramework" : [ {
+    "@value" : "MDR"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#udiDI" : [ {
+    "@value" : "(01)00380740009112"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ActiveImplant"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual medical device in the EUDAMED ontology representing Micra AV Transcatheter Pacing System, intended for Leadless cardiac pacemaker for atrioventricular synchrony."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "DEV-002 - Micra AV Transcatheter Pacing System"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DEV-003",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#deviceName" : [ {
+    "@value" : "Portico Transcatheter Heart Valve"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIII"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#intentedPurpose" : [ {
+    "@value" : "Transcatheter aortic valve replacement (TAVI)"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isActive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isIVD" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isReusable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-002"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#regulatoryFramework" : [ {
+    "@value" : "MDR"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#udiDI" : [ {
+    "@value" : "(01)00800002222291"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#implantableDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual medical device in the EUDAMED ontology representing Portico Transcatheter Heart Valve, intended for Transcatheter aortic valve replacement (TAVI)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "DEV-003 - Portico Transcatheter Heart Valve"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DEV-004",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#deviceName" : [ {
+    "@value" : "SYNERGY Stent System"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIIb"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#intentedPurpose" : [ {
+    "@value" : "Drug-eluting coronary stent"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isActive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isIVD" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isReusable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-006"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#regulatoryFramework" : [ {
+    "@value" : "MDR"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#udiDI" : [ {
+    "@value" : "(01)08714729002817"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ImplantableActiveDevice"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual medical device in the EUDAMED ontology representing SYNERGY Stent System, intended for Drug-eluting coronary stent."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "DEV-004 - SYNERGY Stent System"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DEV-005",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#deviceName" : [ {
+    "@value" : "ACUITY X4 Quadripolar LV Lead"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ClassIII"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#intentedPurpose" : [ {
+    "@value" : "Cardiac resynchronization therapy lead"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isActive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isIVD" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isReusable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-006"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#regulatoryFramework" : [ {
+    "@value" : "MDR"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#udiDI" : [ {
+    "@value" : "(01)08714729004873"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ActiveImplant"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual medical device in the EUDAMED ontology representing ACUITY X4 Quadripolar LV Lead, intended for Cardiac resynchronization therapy lead."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "DEV-005 - ACUITY X4 Quadripolar LV Lead"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DeviceFailure",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk type related to the failure of the device to function as intended"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Device Failure"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DevicePerformance",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk type related to inadequate or degraded performance of the device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Device Performance"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DeviceSafety",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk type related to safety issues affecting the device or patient"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Device Safety"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DiagnosticError",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk type related to incorrect diagnostic results or interpretation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Diagnostic Error"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DiagnosticRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk related to diagnostic errors or incorrect diagnostic performance"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Diagnostic Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DiagnosticError"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FSCA-001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#actionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-02-01"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#addressesIncident" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#INC-001"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#countriesAffected" : [ {
+    "@value" : "EU-wide"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0-3.0."
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#devicesAffected" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@value" : "850"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedFSCARef" : [ {
+    "@value" : "EU-FSCA-2024-000001"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#fscaStatus" : [ {
+    "@value" : "Open"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#scope" : [ {
+    "@value" : "All HeartMate 3 LVAD units implanted since 2020"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#SafetyAlert"
+  }, {
+    "@id" : "_:genid28"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A field safety corrective action created to address the incident INC-001k"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FSCA-001"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FSCA-002",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#actionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-02-28"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#addressesIncident" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#INC-002"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#countriesAffected" : [ {
+    "@value" : "EU-wide + UK"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "Voluntary recall of affected Micra AV lots due to premature battery depletion. Replacement units provided. 97% of affected devices successfully replaced."
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#devicesAffected" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "1240"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedFSCARef" : [ {
+    "@value" : "EU-FSCA-2024-000002"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#fscaStatus" : [ {
+    "@value" : "Closed"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#scope" : [ {
+    "@value" : "Micra AV lots manufactured between 2022-09 and 2023-03"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Recall"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual field safety corrective action in the EUDAMED ontology with reference EU-FSCA-2024-000002 and status Closed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FSCA-002 - EU-FSCA-2024-000002"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FSCA-003",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#actionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-03-15"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#addressesIncident" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#INC-003"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#countriesAffected" : [ {
+    "@value" : "EU-wide"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "Enhanced deployment training and updated IFU for Portico valve implantation technique. New implantation checklist mandatory for all TAVI centres."
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#devicesAffected" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "320"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedFSCARef" : [ {
+    "@value" : "EU-FSCA-2024-000003"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#fscaStatus" : [ {
+    "@value" : "Closed"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#scope" : [ {
+    "@value" : "Portico THV sizes 23mm and 25mm from lots before 2023-11"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#InSituCorrection"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual field safety corrective action in the EUDAMED ontology with reference EU-FSCA-2024-000003 and status Closed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FSCA-003 - EU-FSCA-2024-000003"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FSCA-004",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#actionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-04-10"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#addressesIncident" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#INC-005"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#countriesAffected" : [ {
+    "@value" : "EU-wide"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "Safety communication to implanting cardiologists regarding optimal fixation technique for ACUITY X4 lead. Enhanced fluoroscopy verification protocol at implantation."
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#devicesAffected" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "2100"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedFSCARef" : [ {
+    "@value" : "EU-FSCA-2024-000004"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#fscaStatus" : [ {
+    "@value" : "Open"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#scope" : [ {
+    "@value" : "All ACUITY X4 quadripolar LV leads"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#SafetyAlert"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual field safety corrective action in the EUDAMED ontology with reference EU-FSCA-2024-000004 and status Open."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FSCA-004 - EU-FSCA-2024-000004"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FSCA-005",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#actionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-05-20"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#addressesIncident" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#INC-007"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#countriesAffected" : [ {
+    "@value" : "EU-wide + Switzerland"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "Enhanced surveillance programme: annual DEXA scan and serum particle monitoring for patients with affected tibial inserts. Patients contacted individually."
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#devicesAffected" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "780"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedFSCARef" : [ {
+    "@value" : "EU-FSCA-2024-000005"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#fscaStatus" : [ {
+    "@value" : "Closed"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#scope" : [ {
+    "@value" : "Persona Knee tibial inserts with lot numbers PN-2019-* to PN-2021-*"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#InSituCorrection"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual field safety corrective action in the EUDAMED ontology with reference EU-FSCA-2024-000005 and status Closed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FSCA-005 - EU-FSCA-2024-000005"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A corrective action implemented in the field to address a medical device safety issue"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Field Safety Corrective Action"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "_:genid5"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Germany",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual country used to indicate where a manufacturer is established: Germany."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Germany"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#INC-001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#correctiveActionTaken" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#detectionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-01-10"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedIncidentRef" : [ {
+    "@value" : "EU-INC-2024-000001"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eventDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-01-09"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasAssociatedRisk" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RSK-003"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#outcome" : [ {
+    "@value" : "Serious patient injury - embolic stroke"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#patientAge" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "58"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#patientSex" : [ {
+    "@value" : "Male"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#reportDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-01-15"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#reportedBy" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-001"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#SeriousIncident"
+  }, {
+    "@id" : "_:genid29"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A reported incident associated with the medical device DEV-001"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "INC-001"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#INC-002",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#correctiveActionTaken" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected longevity specification."
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#detectionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-02-01"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedIncidentRef" : [ {
+    "@value" : "EU-INC-2024-000002"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eventDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-01-29"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasAssociatedRisk" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RSK-009"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#outcome" : [ {
+    "@value" : "Device malfunction - premature battery depletion"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#patientAge" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "72"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#patientSex" : [ {
+    "@value" : "Female"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#reportDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-02-03"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#reportedBy" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-001"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#SeriousIncident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual incident reported in the EUDAMED ontology with reference EU-INC-2024-000002 and outcome: Device malfunction - premature battery depletion."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "INC-002 - EU-INC-2024-000002"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#INC-003",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#correctiveActionTaken" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "Portico valve showed paravalvular leak grade III due to partial migration 2 weeks post-TAVI procedure."
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#detectionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-02-18"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedIncidentRef" : [ {
+    "@value" : "EU-INC-2024-000003"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eventDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-02-15"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasAssociatedRisk" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RSK-005"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#outcome" : [ {
+    "@value" : "Surgical intervention required - valve re-anchoring"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#patientAge" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "67"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#patientSex" : [ {
+    "@value" : "Male"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#reportDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-02-20"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#reportedBy" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-002"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#SeriousIncident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual incident reported in the EUDAMED ontology with reference EU-INC-2024-000003 and outcome: Surgical intervention required - valve re-anchoring."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "INC-003 - EU-INC-2024-000003"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#INC-004",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#correctiveActionTaken" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "SYNERGY stent fracture detected on angiography 18 months post-implant causing in-stent restenosis."
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#detectionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-03-03"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedIncidentRef" : [ {
+    "@value" : "EU-INC-2024-000004"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eventDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-02-28"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasAssociatedRisk" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RSK-002"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#outcome" : [ {
+    "@value" : "Device malfunction - stent fracture"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#patientAge" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "55"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#patientSex" : [ {
+    "@value" : "Female"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#reportDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-03-05"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#reportedBy" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-006"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#SeriousIncident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual incident reported in the EUDAMED ontology with reference EU-INC-2024-000004 and outcome: Device malfunction - stent fracture."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "INC-004 - EU-INC-2024-000004"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#INC-005",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#correctiveActionTaken" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "ACUITY X4 lead dislodgement to right ventricle requiring fluoroscopy-guided repositioning."
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#detectionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-03-16"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedIncidentRef" : [ {
+    "@value" : "EU-INC-2024-000005"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eventDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-03-12"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasAssociatedRisk" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RSK-006"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#outcome" : [ {
+    "@value" : "Surgical intervention required - lead extraction"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#patientAge" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "63"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#patientSex" : [ {
+    "@value" : "Male"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#reportDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-03-18"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#reportedBy" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-006"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#SeriousIncident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual incident reported in the EUDAMED ontology with reference EU-INC-2024-000005 and outcome: Surgical intervention required - lead extraction."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "INC-005 - EU-INC-2024-000005"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#INC-007",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#IVDRRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk class defined under the In Vitro Diagnostic Regulation (IVDR)"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "IVDR Risk Class"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ImplantableActiveDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A medical device that is both implantable and active"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Implantable Active Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  }, {
+    "@id" : "_:genid6"
+  }, {
+    "@id" : "_:genid7"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#InSituCorrection",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A field safety corrective action involving correction of the device in its place of use"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "In Situ Correction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  }, {
+    "@id" : "_:genid8"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#InVitroDiagnosticDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A medical device intended for in vitro examination of specimens derived from the human body"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "In Vitro Diagnostic Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  }, {
+    "@id" : "_:genid9"
+  }, {
+    "@id" : "_:genid10"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A reported incident associated with a medical device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "_:genid11"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#InfectionRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk associated with infection caused by the device or its use"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Infection Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#PatientHarm"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#InjuryRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk involving patient injury caused by the device or its use"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Injury Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#PatientHarm"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#InterferenceRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk related to electromagnetic or operational interference affecting the device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Interference Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DevicePerformance"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Ireland",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The country in which the manufacturer MAN-001 is established"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Ireland"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#CompetentAuthority" : [ {
+    "@value" : "Health Products Regulatory Authority (HPRA)"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#authorizationNumber" : [ {
+    "@value" : "IE/2017/001234"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#contactEmail" : [ {
+    "@value" : "regulatory@medtronic.com"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedSRN" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "@value" : "SRN-IE-MED-0001"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isEstablishedIn" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Ireland"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#name" : [ {
+    "@value" : "Medtronic plc"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+  }, {
+    "@id" : "_:genid30"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual manufacturer responsible for producing and registering the medical device DEV-001"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MAN-001"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-002",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#CompetentAuthority" : [ {
+    "@value" : "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#authorizationNumber" : [ {
+    "@value" : "DE/2017/005678"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#contactEmail" : [ {
+    "@value" : "regulatory@abbott.com"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedSRN" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "@value" : "SRN-DE-MED-0002"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isEstablishedIn" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Germany"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#name" : [ {
+    "@value" : "Abbott Medical Devices"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual manufacturer in the EUDAMED ontology representing Abbott Medical Devices, established in Germany."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MAN-002 - Abbott Medical Devices"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-003",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#CompetentAuthority" : [ {
+    "@value" : "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#authorizationNumber" : [ {
+    "@value" : "DE/2017/009012"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#contactEmail" : [ {
+    "@value" : "regulatory@siemens-healthineers.com"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedSRN" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "@value" : "SRN-DE-MED-0003"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isEstablishedIn" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Germany"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#name" : [ {
+    "@value" : "Siemens Healthineers AG"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual manufacturer in the EUDAMED ontology representing Siemens Healthineers AG, established in Germany."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MAN-003 - Siemens Healthineers AG"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-004",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#CompetentAuthority" : [ {
+    "@value" : "Rijksinstituut voor Volksgezondheid en Milieu (RIVM)"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#authorizationNumber" : [ {
+    "@value" : "NL/2017/003456"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#contactEmail" : [ {
+    "@value" : "regulatory@philips.com"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedSRN" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "@value" : "SRN-NL-MED-0004"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isEstablishedIn" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Netherlands"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#name" : [ {
+    "@value" : "Philips Medical Systems"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual manufacturer in the EUDAMED ontology representing Philips Medical Systems, established in Netherlands."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MAN-004 - Philips Medical Systems"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-005",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#CompetentAuthority" : [ {
+    "@value" : "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#authorizationNumber" : [ {
+    "@value" : "DE/2017/007890"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#contactEmail" : [ {
+    "@value" : "regulatory@roche.com"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedSRN" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "@value" : "SRN-DE-MED-0005"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isEstablishedIn" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Germany"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#name" : [ {
+    "@value" : "Roche Diagnostics GmbH"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual manufacturer in the EUDAMED ontology representing Roche Diagnostics GmbH, established in Germany."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MAN-005 - Roche Diagnostics GmbH"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MAN-006",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MDRRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk class defined under the Medical Device Regulation (MDR)"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MDR Risk Class"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MalFunctionRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk caused by malfunction or incorrect operation of the device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MalFunction Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@language" : "en",
+    "@value" : "MalFunction Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DeviceFailure"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An organization responsible for producing and registering a medical device within the European regulatory framework"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://xmlns.com/foaf/0.1/Organization"
+  }, {
+    "@id" : "_:genid12"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MaterialRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk associated with the materials used in the medical device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Material Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#PatientHarm"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A regulated medical device represented in the European catalogue"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Medical Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://schema.org/MedicalDevice"
+  }, {
+    "@id" : "_:genid13"
+  }, {
+    "@id" : "_:genid14"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#NearMissIncident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An incident that requires a field safety corrective action"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Near Miss Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  }, {
+    "@id" : "_:genid15"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Netherlands",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual country used to indicate where a manufacturer is established: Netherlands."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Netherlands"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#PatientHarm",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk type related to harm or injury caused to the patient"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Patient Harm"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#ProductQuality",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk type related to quality defects in the device or its components"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Product Quality"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RSK-001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "Complete loss of electrical function leading to device shutdown"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#imdrfCode" : [ {
+    "@value" : "A0101"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#name" : [ {
+    "@value" : "Device failure - electrical"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#probability" : [ {
+    "@value" : "Low"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#severity" : [ {
+    "@value" : "Critical"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MalFunctionRisk"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual risk in the EUDAMED ontology representing Device failure - electrical with severity Critical and probability Low."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RSK-001 - Device failure - electrical"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RSK-002",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "Structural failure of mechanical components under physiological load"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#imdrfCode" : [ {
+    "@value" : "A0102"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#name" : [ {
+    "@value" : "Device failure - mechanical"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#probability" : [ {
+    "@value" : "Medium"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#severity" : [ {
+    "@value" : "Critical"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MalFunctionRisk"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual risk in the EUDAMED ontology representing Device failure - mechanical with severity Critical and probability Medium."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RSK-002 - Device failure - mechanical"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RSK-003",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#affectsDeviceType" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DEV-001"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "Thrombus formation on device surface causing embolic events"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#imdrfCode" : [ {
+    "@value" : "A0201"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#name" : [ {
+    "@value" : "Thrombosis - device-related"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#probability" : [ {
+    "@value" : "Low"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#severity" : [ {
+    "@value" : "Critical"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#InjuryRisk"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#PatientHarm"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An identified risk related to device-associated thrombosis"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RSK-003"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RSK-004",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "Mechanical destruction of red blood cells by pump mechanism"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#imdrfCode" : [ {
+    "@value" : "A0202"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#name" : [ {
+    "@value" : "Hemolysis - pump-induced"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#probability" : [ {
+    "@value" : "Low"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#severity" : [ {
+    "@value" : "Serious"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#InjuryRisk"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual risk in the EUDAMED ontology representing Hemolysis - pump-induced with severity Serious and probability Low."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RSK-004 - Hemolysis - pump-induced"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RSK-005",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description" : [ {
+    "@value" : "Unintended displacement of implant from intended anatomical position"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#imdrfCode" : [ {
+    "@value" : "A0301"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#name" : [ {
+    "@value" : "Device migration - implant"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#probability" : [ {
+    "@value" : "Low"
+  } ],
+  "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#severity" : [ {
+    "@value" : "Serious"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MalFunctionRisk"
+  }, {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual risk in the EUDAMED ontology representing Device migration - implant with severity Serious and probability Low."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RSK-005 - Device migration - implant"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RSK-006",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RSK-009",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RadiationRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk related to radiation emitted by or associated with the device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Radiation Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#PatientHarm"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Recall",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A field safety corrective action involving the recall of devices from the market or users"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Recall"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  }, {
+    "@id" : "_:genid16"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An identified risk associated with a medical device or its use"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Risk"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A regulatory risk class assigned to a medical device under MDR or IVDR"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Risk Class"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#SafetyAlert",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A field safety corrective action based on issuing a safety alert"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Safety Alert"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  }, {
+    "@id" : "_:genid17"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#SelfTestDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An in vitro diagnostic device intended to be used by lay persons"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Self-Test Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  }, {
+    "@id" : "_:genid18"
+  }, {
+    "@id" : "_:genid19"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#SeriousIncident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An incident involving serious deterioration of health, serious injury or death"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Serious Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  }, {
+    "@id" : "_:genid20"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#SingleUserDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A medical device intended to be used once on a single patient during a single procedure"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Single-User Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  }, {
+    "@id" : "_:genid21"
+  }, {
+    "@id" : "_:genid22"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#SoftwareRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A risk associated with software errors, failures or vulnerabilities in the device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Software Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#DeviceFailure"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Sweden",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual country used to indicate where a manufacturer is established: Sweden."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Sweden"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Switzerland",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual country used to indicate where a manufacturer is established: Switzerland."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Switzerland"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#UserNotice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A field safety corrective action based on informing users about a safety issue"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "User Notice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  }, {
+    "@id" : "_:genid23"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#actionDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Stores the date on which the field safety corrective action was initiated"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "action date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#addressesIncident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Relates a field safety corrective action to the incident it addresses"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "addresses incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#affectsDeviceType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Relates a risk to the type of medical device affected by it"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "affects device type"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#authorizationNumber",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Authorization number assigned to the manufacturer by the competent authority"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "authorization number"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#contactEmail",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Contact email address of the manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "contact email"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#correctiveActionTaken",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates whether a corrective action has been taken in response to the incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "corrective action taken"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#countriesAffected",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Stores the countries affected by the corrective action"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "countries affected"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#description",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype", "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Provides a textual description of the resource"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "description"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#detectionDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Stores the date on which the incident was detected"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "detection date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#deviceName",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Stores the commercial name of the medical device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "device name"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#devicesAffected",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Stores the number of devices affected by the corrective action"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "devices affected"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#integer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedFSCARef",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Stores the reference identifier assigned to the field safety corrective action in EUDAMED"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "EUDAMED FSCA reference"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedIncidentRef",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Stores the reference identifier assigned to the incident in EUDAMED"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "EUDAMED incident reference"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eudamedSRN",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Single Registration Number assigned to the manufacturer in EUDAMED"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "eudamed srn"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#anyURI"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#eventDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Stores the date on which the incident occurred"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "event date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#fscaStatus",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates the current status of the field safety corrective action"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FSCA status"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasAssociatedRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Relates an incident to the risk associated with it"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has associated risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#hasRiskClass",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Relates a medical device to its regulatory risk class"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has risk class"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#imdrfCode",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Stores the IMDRF code assigned to the identified risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "IMDRF code"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#implantableDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A medical device intended to be introduced into the human body and remain there after the procedure"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Implantable Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  }, {
+    "@id" : "_:genid24"
+  }, {
+    "@id" : "_:genid25"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#intentedPurpose",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Describes the intended medical purpose of the device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "intented purpose"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#involvesDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Relates a field safety corrective action to the medical device involved"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "involves device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isActive",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates whether the device is an active medical device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is active"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isEstablishedIn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Relates a manufacturer to the country in which it is established"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is established in"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isIVD",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates whether the device is an in vitro diagnostic device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is IVD"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isImplantable",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates whether the device is implantable"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is implantable"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isReusable",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates whether the device is reusable"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is reusable"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#isSubclassifiedUnder",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Transitive property relating MDR/IVDR risk classes in ascending order of severity. Enables inference that a device associated with ClassIIb is also indirectly associated with ClassIII."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is subclassified under"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#RiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Relates a medical device to its manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "manufactured by"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#manufacturerId",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Unique identifier assigned to a manufacturer in the ontology"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "manufacturer id"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#name",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Official name of the resource"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "name"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#outcome",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Describes the clinical or operational outcome of the incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "outcome"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#patientAge",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Stores the age of the patient involved in the incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "patient age"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#integer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#patientSex",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Stores the sex of the patient involved in the incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "patient sex"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#probability",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates the estimated probability of occurrence of the risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "probability"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#regulatoryFramework",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates the regulatory framework under which the device is classified"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "regulatory framework"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#reportDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Stores the date on which the incident was officially reported"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "report date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#reportedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Relates an incident to the manufacturer that reported it"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "reported by"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#scope",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Describes the scope of the corrective action"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#FieldSafetyCorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "scope"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#severity",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates the severity level associated with the risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "severity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#udiDI",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Stores the Unique Device Identifier of the medical device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "UDI-DI"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#vann:preferredNamespacePrefix",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Annotation property vann:preferred Namespace Prefix used to document metadata in the EUDAMED ontology."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "vann:preferred Namespace Prefix"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology#vann:preferredNamespaceUri",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Annotation property vann:preferred Namespace Uri used to document metadata in the EUDAMED ontology."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "vann:preferred Namespace Uri"
+  } ]
+}, {
+  "@id" : "http://www.uoc.edu/knowledgeManagement/eudamed-ontology/1.0",
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Ontology for representing high-risk medical devices, in vitro diagnostic devices, manufacturers, risks, incidents and field safety corrective actions in the European EUDAMED regulatory context."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "EUDAMED Ontology for High-Risk Medical Devices and IVDs"
+  } ]
+}, {
+  "@id" : "http://www.w3.org/2001/XMLSchema#date",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
+}, {
+  "@id" : "http://www.w3.org/2002/07/owl#sameAs",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.w3.org/2002/07/owl#versionIRI",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.w3.org/2003/11/swrl#AtomList",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl"
+  } ]
+}, {
+  "@id" : "http://www.w3.org/2003/11/swrl#ClassAtom",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl"
+  } ]
+}, {
+  "@id" : "http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl"
+  } ]
+}, {
+  "@id" : "http://www.w3.org/2003/11/swrl#Imp",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl"
+  } ]
+}, {
+  "@id" : "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl"
+  } ]
+}, {
+  "@id" : "http://www.w3.org/2003/11/swrl#Variable",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl"
+  } ]
+}, {
+  "@id" : "http://xmlns.com/foaf/0.1/Organization",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
+    "@id" : "http://xmlns.com/foaf/0.1/"
+  } ]
+}, {
+  "@id" : "https://schema.org/MedicalDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
+    "@id" : "https://schema.org/"
+  } ]
+}, {
+  "@id" : "urn:swrl:var#a",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#Variable"
+  } ]
+}, {
+  "@id" : "urn:swrl:var#d",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#Variable"
+  } ]
+}, {
+  "@id" : "urn:swrl:var#i",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#Variable"
+  } ]
+}, {
+  "@id" : "urn:swrl:var#r",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2003/11/swrl#Variable"
+  } ]
+} ]
